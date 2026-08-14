@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Check } from "lucide-react";
 import { ROADMAP } from "../data/planData";
 import Reveal from "./ui/Reveal";
 import SectionHeading from "./ui/SectionHeading";
@@ -6,7 +7,7 @@ import Card from "./ui/Card";
 import Section from "./ui/Section";
 
 const MILESTONE_SPANS = {
-  "First Release": 2,
+  "First Release": 1,
   "Core Product": 3,
   "Production V1": 1,
 };
@@ -17,6 +18,7 @@ export default function Roadmap() {
       <SectionHeading
         eyebrow="Full Product Roadmap"
         heading={ROADMAP.heading}
+        body={ROADMAP.summary}
         align="center"
         className="mx-auto"
       />
@@ -25,7 +27,7 @@ export default function Roadmap() {
         <div className="min-w-[880px] sm:min-w-0">
           {/* Milestone bar */}
           <Reveal>
-            <div className="grid grid-cols-6 gap-3 mb-3">
+            <div className="grid grid-cols-5 gap-3 mb-3">
               {ROADMAP.milestones.map((m) => (
                 <div
                   key={m}
@@ -52,7 +54,7 @@ export default function Roadmap() {
               className="absolute top-5 left-0 right-0 h-px bg-accent-400"
             />
 
-            <div className="relative grid grid-cols-6 gap-3">
+            <div className="relative grid grid-cols-5 gap-3">
               {ROADMAP.phases.map((phase, i) => (
                 <Reveal key={phase.phase} delay={i * 0.08} direction="up">
                   <div className="flex flex-col items-center">
@@ -71,6 +73,16 @@ export default function Roadmap() {
                         {phase.title}
                       </p>
                       <p className="mt-2 text-xs font-semibold text-accent-600">{phase.duration}</p>
+                      {phase.items && (
+                        <ul className="mt-3 pt-3 border-t border-ink-100 space-y-1.5 text-left">
+                          {phase.items.map((item) => (
+                            <li key={item} className="flex items-start gap-1.5 text-[11.5px] text-ink-500 leading-snug">
+                              <Check size={12} className="text-accent-500 mt-0.5 shrink-0" />
+                              <span>{item}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
                     </Card>
                   </div>
                 </Reveal>

@@ -25,7 +25,7 @@ export const HERO = {
     },
     {
       label: "PRODUCTION V1",
-      value: "~8–11 months",
+      value: "~8–9 months",
       description: "Full platform across operations, finance, HR, CRM and AI.",
     },
     {
@@ -445,18 +445,24 @@ export const FIRST_RELEASE = {
 
 export const ROADMAP = {
   heading: "Full product roadmap",
+  summary: "First working core in 2–3 months. Target: Production V1 in ~8–9 months.",
   phases: [
     {
-      phase: "PHASE 0",
-      title: "Platform Core",
-      duration: "3–5 weeks",
-      milestone: "First Release",
-    },
-    {
       phase: "PHASE 1",
-      title: "POS + KDS + Inventory",
-      duration: "2–3 months total first release",
+      title: "Core + POS/KDS + Inventory",
+      duration: "2–3 months",
       milestone: "First Release",
+      items: [
+        "VORTIX platform core",
+        "Foodics integration",
+        "Recipe / BOM",
+        "Inventory",
+        "Waste Management",
+        "Food Cost",
+        "KDS / kitchen workflow",
+        "Basic dashboards",
+        "End-to-end testing",
+      ],
     },
     {
       phase: "PHASE 2",
@@ -479,12 +485,12 @@ export const ROADMAP = {
     {
       phase: "PHASE 5",
       title: "AI + Digital Twin",
-      duration: "~2–3 months initial AI release",
+      duration: "~2 months initial production release",
       milestone: "Production V1",
     },
   ],
   milestones: ["First Release", "Core Product", "Production V1"],
-  note: "These are engineering estimates, not fixed contractual deadlines. Integration access, provider onboarding, scope and testing can affect the timeline.",
+  note: "These are initial engineering estimates rather than fixed deadlines. The timeline depends on third-party API access, provider onboarding, integration requirements, final scope, real-world testing and production hardening.",
 };
 
 export const INTEGRATION_PROCESS = {
