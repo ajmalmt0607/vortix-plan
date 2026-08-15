@@ -19,13 +19,13 @@ export const HERO = {
     "Build the VORTIX core where it creates differentiation. Integrate mature services where rebuilding them would add unnecessary time and complexity.",
   stats: [
     {
-      label: "FIRST WORKING RELEASE",
+      label: "FIRST WORKING CORE",
       value: "2–3 months",
       description: "Operational core: Foodics integration, inventory, waste, food cost.",
     },
     {
       label: "PRODUCTION V1",
-      value: "~8–9 months",
+      value: "~7–8 months",
       description: "Full platform across operations, finance, HR, CRM and AI.",
     },
     {
@@ -445,11 +445,11 @@ export const FIRST_RELEASE = {
 
 export const ROADMAP = {
   heading: "Full product roadmap",
-  summary: "First working core in 2–3 months. Target: Production V1 in ~8–9 months.",
+  summary: "Initial working core: 2–3 months. Production V1 target: ~7–8 months.",
   phases: [
     {
       phase: "PHASE 1",
-      title: "Core + POS/KDS + Inventory",
+      title: "Core Platform + POS/KDS Integration + Inventory + Recipe + Waste + Food Cost",
       duration: "2–3 months",
       milestone: "First Release",
       items: [
@@ -484,13 +484,13 @@ export const ROADMAP = {
     },
     {
       phase: "PHASE 5",
-      title: "AI + Digital Twin",
-      duration: "~2 months initial production release",
+      title: "AI + Digital Twin + Production Hardening",
+      duration: "~1–1.5 months",
       milestone: "Production V1",
     },
   ],
   milestones: ["First Release", "Core Product", "Production V1"],
-  note: "These are initial engineering estimates rather than fixed deadlines. The timeline depends on third-party API access, provider onboarding, integration requirements, final scope, real-world testing and production hardening.",
+  note: "These are estimated timelines and may vary depending on third-party API access, provider onboarding, integration requirements, final scope, testing, and production hardening.",
 };
 
 export const INTEGRATION_PROCESS = {
